@@ -1,0 +1,26 @@
+{
+  "id": "zipkin",
+  "recipe": "zipkin-v1",
+  "version": "3.6.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-zipkin#readme",
+  "official": "https://zipkin.io/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Zipkin",
+      "auth": "OpenZipkin contributors",
+      "descript": "Collect HTTP tracing spans and inspect application request timings in a browser.",
+      "important": "Traces are stored in memory for development and are cleared when the container restarts. Keep this endpoint on a trusted network.",
+      "release_note": "Initial TOS package for OpenZipkin 3.6.1."
+    },
+    "zh-cn": {
+      "name": "Zipkin",
+      "auth": "OpenZipkin 贡献者",
+      "descript": "接收 HTTP 上报的链路追踪数据，通过浏览器查看应用请求的耗时。",
+      "important": "追踪数据保存在内存中，容器重启会清空数据。请在可信网络使用。",
+      "release_note": "OpenZipkin 3.6.1 的首个 TOS 安装包。"
+    }
+  }
+}

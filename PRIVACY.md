@@ -1,0 +1,5 @@
+# Zipkin on TOS privacy policy
+
+Applications configured by the NAS administrator submit traces to Zipkin over HTTP. Traces can include service names, timing, network details, route names, identifiers and any tags the sending application includes. Zipkin uses this information to display request paths and timings. The packaged service keeps up to 50,000 spans in process memory. Older traces are evicted at capacity and remaining traces clear when the service restarts. Configured collectors, clients and reverse proxies can maintain separate logs under the administrator's retention policy.
+
+The NAS administrator controls which applications submit traces and which users can connect to Zipkin. Review traces in the web UI, correct tags at the source, and restart the service to clear its current store. For access or deletion requests, contact the NAS administrator. The default trace store receives and serves data on the NAS and has no configured external destination. Installation and updates fetch packages and images from their registries. Report packaging issues without including private traces or logs.
